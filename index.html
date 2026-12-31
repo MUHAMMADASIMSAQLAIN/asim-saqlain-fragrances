@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ASIM SAQLAIN — Fragrance After Dark</title>
-<meta name="description" content="ASIM SAQLAIN. Midnight Oud, Ruby Oud, Oceanic Edge and Emerald Intense. Fragrance After Dark.">
+<meta name="description" content="ASIM SAQLAIN. Luxury Extrait de Parfum house — Midnight Oud, Ruby Oud, Emerald Intense and Oceanic Edge. Fragrance After Dark.">
 <meta name="theme-color" content="#050505">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/keyframes/01-bottle-spotlight.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/keyframes/hero-poster-clean.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,15 +21,25 @@
   <a class="brand" href="#top" aria-label="ASIM SAQLAIN, home">ASIM SAQLAIN</a>
   <nav class="nav-main" aria-label="Primary">
     <a href="#collection">Collection</a>
+    <a href="#finder">Scent Finder</a>
     <a href="#notes">Notes</a>
     <a href="#midnight-oud">Midnight Oud</a>
   </nav>
-  <a class="pill nav-cta" href="#collection">Discover</a>
-  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  <div class="header-actions">
+    <button type="button" class="bag-btn" id="bag-open" aria-label="Open shopping bag">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="bag-label">Bag</span>
+      <span class="bag-count" id="bag-count">0</span>
+    </button>
+    <a class="pill nav-cta" href="#collection">Discover</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  </div>
 </header>
+
 <div class="drawer" id="drawer" aria-hidden="true" inert>
   <nav aria-label="Mobile">
     <a href="#collection">Collection</a>
+    <a href="#finder">Scent Finder</a>
     <a href="#notes">Notes</a>
     <a href="#midnight-oud">Midnight Oud</a>
     <a class="pill" href="#collection">Discover</a>
@@ -37,82 +47,161 @@
 </div>
 
 <main id="top">
+  <!-- SCROLL-CONTROLLED CINEMATIC HERO -->
   <section class="hero" id="hero" aria-labelledby="hero-title">
     <h1 class="sr-only" id="hero-title">ASIM SAQLAIN — Fragrance After Dark</h1>
     <div class="sticky" id="sticky">
       <div class="media">
-        <video id="ritual" autoplay muted playsinline loop preload="auto" poster="assets/keyframes/01-bottle-spotlight.png" disablepictureinpicture aria-hidden="true" tabindex="-1">
-          <source src="assets/video/elan-noir-ritual.mp4" type="video/mp4">
+        <video id="ritual" muted playsinline preload="auto" poster="assets/keyframes/hero-poster-clean.jpg" disablepictureinpicture aria-hidden="true" tabindex="-1">
+          <source src="assets/video/asim-saqlain-ritual.mp4" type="video/mp4">
         </video>
       </div>
-      <div class="shade" aria-hidden="false">
-        <div class="scene l" data-start="0.03" data-end="0.20" style="--top:46%"><p class="eyebrow">Extrait de Parfum</p><p class="scene-title">Night begins with a single note.</p></div>
-        <div class="scene r" data-start="0.23" data-end="0.40" style="--top:24%"><p class="eyebrow">The Awakening</p><p class="scene-title">Every note rises.</p></div>
-        <div class="scene l" data-start="0.43" data-end="0.60" style="--top:54%"><p class="eyebrow">The Composition</p><p class="scene-title">Elements become emotion.</p></div>
-        <div class="scene r" data-start="0.63" data-end="0.80" style="--top:34%"><p class="eyebrow">The Extraction</p><p class="scene-title">Light becomes liquid.</p></div>
-        <div class="scene l" data-start="0.83" data-end="0.97" style="--top:40%"><p class="eyebrow">The Ritual</p><p class="scene-title">Wear the hour after dark.</p></div>
+      <div class="shade">
+        <div class="scene l" data-start="-0.06" data-end="0.20" style="--top:44%">
+          <p class="eyebrow">Extrait de Parfum</p>
+          <p class="scene-title">Night begins with a <em>single note</em>.</p>
+          <p class="scene-copy">A rare high-concentration fragrance crafted for the quiet hours after dark.</p>
+        </div>
+        <div class="scene r" data-start="0.22" data-end="0.40" style="--top:32%">
+          <p class="eyebrow">The Awakening</p>
+          <p class="scene-title">Every note <em>rises</em>.</p>
+          <p class="scene-copy">Dark rose, saffron and smoky agarwood unfold slowly through warmth and shadow.</p>
+        </div>
+        <div class="scene l" data-start="0.42" data-end="0.60" style="--top:50%">
+          <p class="eyebrow">The Composition</p>
+          <p class="scene-title">Elements become <em>emotion</em>.</p>
+          <p class="scene-copy">Rare botanicals layered in harmony into an unmistakable personal signature.</p>
+        </div>
+        <div class="scene r" data-start="0.62" data-end="0.80" style="--top:36%">
+          <p class="eyebrow">The Extraction</p>
+          <p class="scene-title">Light becomes <em>liquid</em>.</p>
+          <p class="scene-copy">Warm amber, smoked cedar and velvety musk distilled for lasting presence.</p>
+        </div>
+        <div class="scene l" data-start="0.82" data-end="0.98" style="--top:40%">
+          <p class="eyebrow">The Ritual</p>
+          <p class="scene-title">Wear the hour <em>after dark</em>.</p>
+          <p class="scene-copy">Four distinct Extrait compositions tailored for every evening mood.</p>
+        </div>
       </div>
+
+      <div class="chapter-dots" id="chapter-dots" aria-label="Hero chapters">
+        <button type="button" data-jump="0.00" class="active" aria-label="Chapter 1"></button>
+        <button type="button" data-jump="0.30" aria-label="Chapter 2"></button>
+        <button type="button" data-jump="0.50" aria-label="Chapter 3"></button>
+        <button type="button" data-jump="0.70" aria-label="Chapter 4"></button>
+        <button type="button" data-jump="0.90" aria-label="Chapter 5"></button>
+      </div>
+
       <div class="scroll-cue" id="cue" aria-hidden="true">Scroll</div>
+      <div class="hero-progress" id="hero-progress" aria-hidden="true"></div>
       <div class="hero-exit" id="exit" aria-hidden="true"></div>
     </div>
   </section>
 
+  <!-- HOUSE PROMISE STRIP -->
+  <section class="promise-strip" aria-label="House standards">
+    <div class="promise-grid">
+      <div class="promise-item"><strong>30% Concentration</strong><span>True Extrait de Parfum longevity</span></div>
+      <div class="promise-item"><strong>Luxury Presentation</strong><span>Heavy architectural glass &amp; gift box</span></div>
+      <div class="promise-item"><strong>Nationwide Delivery</strong><span>Fast dispatch across Pakistan</span></div>
+      <div class="promise-item"><strong>Concierge Ordering</strong><span>Instant confirmation on WhatsApp</span></div>
+    </div>
+  </section>
+
+  <!-- THE COLLECTION (4 BALANCED CARDS) -->
   <section class="section" id="collection" aria-labelledby="collection-title">
     <header class="sec-head reveal">
       <p class="eyebrow">The Collection</p>
       <h2 id="collection-title">Choose Your Essence</h2>
-      <p class="sub">Three distinct compositions, created for three different hours of the evening.</p>
+      <p class="sub">Four distinct compositions, crafted for every hour of the evening.</p>
     </header>
-    <div class="cards">
-      <article class="card reveal" style="--rim:#B89155">
-        <div class="card-img"><img src="assets/products/product-midnight-oud.png" alt="Midnight Oud Extrait de Parfum bottle and presentation box" width="1200" height="1500" loading="lazy" decoding="async"></div>
-        <div class="card-body"><p class="eyebrow">Luxury Collection</p><h3>Midnight Oud — Extrait De Parfum (50 ml)</h3><p class="notes">Extrait de Parfum · 50 ml</p><p class="card-price"><span>Rs 4,500.00</span><del>Rs 5,500.00</del></p></div>
-      </article>
-      <article class="card reveal" style="--rim:#B36A32">
-        <div class="card-img"><img src="assets/products/product-dawn-veil.png" alt="Ruby Oud Eau de Parfum bottle and presentation box" width="1200" height="1500" loading="lazy" decoding="async"></div>
-        <div class="card-body"><p class="eyebrow">Luxury Collection</p><h3>Ruby Oud — Extrait De Parfum (50 ml)</h3><p class="notes">Extrait de Parfum · 50 ml</p><p class="card-price"><span>Rs 4,500.00</span><del>Rs 5,500.00</del></p></div>
-      </article>
-      <article class="card reveal" style="--rim:#2b8c72">
-        <div class="card-img"><img src="assets/products/product-emerald-intense.png" alt="Emerald Intense Eau de Parfum bottle and presentation box" width="1200" height="1500" loading="lazy" decoding="async"></div>
-        <div class="card-body"><p class="eyebrow">Luxury Collection</p><h3>Emerald Intense — Extrait De Parfum (50 ml)</h3><p class="notes">Extrait de Parfum · 50 ml</p><p class="card-price"><span>Rs 4,500.00</span><del>Rs 5,500.00</del></p></div>
-      </article>
-      <article class="card reveal" style="--rim:#7f9cc6">
-        <div class="card-img"><img src="assets/products/product-amber-dusk.png" alt="Oceanic Edge Eau de Parfum bottle and presentation box" width="1200" height="1500" loading="lazy" decoding="async"></div>
-        <div class="card-body"><p class="eyebrow">Luxury Collection</p><h3>Oceanic Edge — Extrait De Parfum (50 ml)</h3><p class="notes">Extrait de Parfum · 50 ml</p><p class="card-price"><span>Rs 4,500.00</span><del>Rs 5,500.00</del></p></div>
-      </article>
+    <div class="cards" id="collection-grid"></div>
+  </section>
+
+  <!-- INTERACTIVE SCENT FINDER -->
+  <section class="section finder-section" id="finder" aria-labelledby="finder-title">
+    <div class="finder-wrap reveal">
+      <header class="sec-head" style="margin-bottom:2.4rem;">
+        <p class="eyebrow">Bespoke Guidance</p>
+        <h2 id="finder-title">Find Your Signature</h2>
+        <p class="sub">Select your preferred mood and setting — we will recommend the composition that fits you best.</p>
+      </header>
+      <div class="finder-grid">
+        <div class="finder-controls">
+          <div class="finder-group">
+            <span class="finder-label">01 &mdash; Choose the mood</span>
+            <div class="chip-row" id="mood-chips">
+              <button type="button" class="chip active" data-mood="dark">Dark &amp; Smoky</button>
+              <button type="button" class="chip" data-mood="romantic">Warm &amp; Spiced</button>
+              <button type="button" class="chip" data-mood="green">Green &amp; Woody</button>
+              <button type="button" class="chip" data-mood="fresh">Fresh &amp; Crisp</button>
+            </div>
+          </div>
+          <div class="finder-group">
+            <span class="finder-label">02 &mdash; When will you wear it?</span>
+            <div class="chip-row" id="occasion-chips">
+              <button type="button" class="chip active" data-occ="evening">Evening &amp; Events</button>
+              <button type="button" class="chip" data-occ="signature">Daily Signature</button>
+              <button type="button" class="chip" data-occ="gift">Luxury Gift</button>
+            </div>
+          </div>
+        </div>
+        <div class="finder-result" id="finder-result" aria-live="polite"></div>
+      </div>
     </div>
   </section>
 
+  <!-- OLFACTORY ACCORD -->
   <section class="section notes" id="notes" aria-labelledby="notes-title">
     <img class="notes-bg" src="assets/keyframes/05-notes-vertical-spiral.png" alt="" width="1600" height="893" loading="lazy" decoding="async">
     <header class="sec-head reveal">
       <p class="eyebrow">The Accord</p>
-      <h2 id="notes-title">Built in layers.</h2>
+      <h2 id="notes-title">Built in <em>layers</em>.</h2>
+      <p class="sub">Every bottle unfolds in three deliberate movements from first spray to midnight dry-down.</p>
     </header>
     <div class="layers">
-      <div class="layer reveal"><h3>Top</h3><ul><li>Bergamot</li><li>Saffron</li><li>Black Pepper</li></ul></div>
-      <div class="layer reveal"><h3>Heart</h3><ul><li>Dark Rose</li><li>Jasmine</li><li>Amber</li></ul></div>
-      <div class="layer reveal"><h3>Base</h3><ul><li>Oud</li><li>Leather</li><li>Smoked Cedar</li><li>White Musk</li></ul></div>
+      <div class="layer reveal">
+        <span class="layer-idx">I</span>
+        <h3>Top Notes</h3>
+        <ul><li>Bergamot</li><li>Saffron</li><li>Black Pepper</li></ul>
+        <p class="layer-desc">The opening spark — luminous, spiced, and immediately memorable.</p>
+      </div>
+      <div class="layer reveal">
+        <span class="layer-idx">II</span>
+        <h3>Heart Notes</h3>
+        <ul><li>Dark Rose</li><li>Jasmine</li><li>Amber</li></ul>
+        <p class="layer-desc">The emotional centre where warmth, depth, and character unfold.</p>
+      </div>
+      <div class="layer reveal">
+        <span class="layer-idx">III</span>
+        <h3>Base Notes</h3>
+        <ul><li>Oud</li><li>Leather</li><li>Smoked Cedar</li><li>White Musk</li></ul>
+        <p class="layer-desc">The lasting signature of rare woods, velvet smoke, and skin.</p>
+      </div>
     </div>
   </section>
 
+  <!-- SIGNATURE SPOTLIGHT: MIDNIGHT OUD -->
   <section class="section signature" id="midnight-oud" aria-labelledby="mo-title">
     <div class="sig-frame-wrapper reveal">
       <div class="sig-img">
-        <img src="assets/products/product-midnight-oud.png" alt="Midnight Oud Extrait de Parfum" width="1200" height="1500" loading="lazy" decoding="async">
+        <img src="assets/products/product-midnight-oud.png" alt="Midnight Oud Extrait de Parfum bottle and presentation box" width="1200" height="1500" loading="lazy" decoding="async">
       </div>
     </div>
     <div class="sig-text reveal">
-      <p class="eyebrow">Signature Fragrance</p>
+      <p class="eyebrow">Signature Extrait</p>
       <h2 id="mo-title">Midnight Oud</h2>
-      <p class="lead">Extrait de Parfum. A rare, high-concentration composition where dark velvety rose meets smoked woods, leather and pure agarwood — made to linger long after dark.</p>
+      <p class="lead">Extrait de Parfum. A rare, high-concentration composition where dark velvety rose meets smoked woods, leather, and pure agarwood — composed to linger long after dark.</p>
       <ul class="specs">
         <li><strong>50 ML</strong>Extrait de Parfum</li>
         <li><strong>30%</strong>Perfume Concentration</li>
-        <li><strong>Long-lasting</strong>Wear</li>
-        <li><strong>Unisex</strong>Composition</li>
+        <li><strong>Long-Lasting</strong>10+ Hour Wear</li>
+        <li><strong>Unisex</strong>Evening Composition</li>
       </ul>
-      <a class="pill" href="#notes">Explore The Accord</a>
+      <div class="sig-cta">
+        <button type="button" class="pill pill-solid" onclick="addToBag('midnight-oud')">Add to Bag &mdash; Rs 4,500</button>
+        <a class="pill" href="#notes">Explore The Accord</a>
+      </div>
     </div>
   </section>
 </main>
@@ -121,22 +210,53 @@
   <p class="wordmark">ASIM SAQLAIN</p>
   <p class="tagline">Fragrance After Dark</p>
   <nav class="flinks" aria-label="Footer">
-    <a href="#collection">Collection</a><a href="#notes">Notes</a><a href="#midnight-oud">Midnight Oud</a>
+    <a href="#collection">Collection</a>
+    <a href="#finder">Scent Finder</a>
+    <a href="#notes">Notes</a>
+    <a href="#midnight-oud">Midnight Oud</a>
     <a href="mailto:asimsaqlain85@gmail.com">Email</a>
-    <a href="tel:+923165101890">Call: 03165101890</a>
+    <a href="tel:+923165101890">0316-5101890</a>
     <a href="https://wa.me/923165101890" target="_blank" rel="noopener noreferrer">WhatsApp</a>
     <a href="https://www.instagram.com/asimsaqlain3/" target="_blank" rel="noopener noreferrer">Instagram</a>
     <button type="button" id="privacy-open">Privacy</button>
   </nav>
-  <blockquote>“Created for the hours between light and memory.”</blockquote>
-  <p class="copy">© 2026 ASIM SAQLAIN. All rights reserved.</p>
+  <blockquote>&ldquo;Created for the hours between light and memory.&rdquo;</blockquote>
+  <p class="copy">&copy; 2027 ASIM SAQLAIN. All rights reserved.</p>
 </footer>
 
+<!-- PRODUCT QUICK-VIEW MODAL -->
+<dialog id="product-modal" class="product-modal" aria-labelledby="pm-title">
+  <button type="button" class="modal-x" id="pm-close" aria-label="Close details">&times;</button>
+  <div class="pm-grid" id="pm-content"></div>
+</dialog>
+
+<!-- LUXURY SHOPPING BAG DRAWER -->
+<div class="bag-backdrop" id="bag-backdrop" aria-hidden="true"></div>
+<aside class="bag-drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true">
+  <div class="bag-head">
+    <div>
+      <p class="eyebrow" style="margin-bottom:2px;">Your Selection</p>
+      <h3>Shopping Bag</h3>
+    </div>
+    <button type="button" class="modal-x" id="bag-close" aria-label="Close shopping bag">&times;</button>
+  </div>
+  <div class="bag-items" id="bag-items"></div>
+  <div class="bag-foot">
+    <div class="bag-summary-row"><span>Delivery</span><span id="bag-ship">Calculated on WhatsApp</span></div>
+    <div class="bag-summary-row total"><span>Subtotal</span><strong id="bag-total">Rs 0</strong></div>
+    <button type="button" class="pill pill-solid" style="width:100%;" id="bag-checkout">Order on WhatsApp</button>
+    <p class="bag-note">Cash on delivery &amp; bank transfer available nationwide.</p>
+  </div>
+</aside>
+
+<!-- PRIVACY DIALOG -->
 <dialog id="privacy" aria-labelledby="privacy-title">
   <h2 id="privacy-title">Privacy</h2>
-  <p>This website does not use cookies, trackers or accounts, and collects no personal data. If you write to us by email, we use your message only to reply.</p>
+  <p>This website does not use third-party tracking cookies or advertising pixels. Your shopping bag is stored only in your browser for convenience. If you contact us via email or WhatsApp, your message is used solely to fulfill your inquiry or order.</p>
   <button type="button" class="pill" id="privacy-close">Close</button>
 </dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="script.js"></script>
 </body>
 </html>
