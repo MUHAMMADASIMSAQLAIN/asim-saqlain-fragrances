@@ -650,8 +650,11 @@ dialog p { margin-bottom: 1.4rem; color: var(--ivory-soft); }
 @media (max-width: 720px) {
   .chapter-dots { display: none !important; }
   .media {
-    top: calc(var(--hh) + 18px);
+    top: calc(var(--hh) + 12px);
     bottom: 34svh;
+  }
+  .media video {
+    transform: none;
   }
   .scene, .scene.l, .scene.r {
     bottom: calc(max(2.6rem, 6svh) + env(safe-area-inset-bottom));
