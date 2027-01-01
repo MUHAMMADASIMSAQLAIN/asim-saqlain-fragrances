@@ -580,6 +580,60 @@ dialog p { margin-bottom: 1.4rem; color: var(--ivory-soft); }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* Responsive */
+/* Portrait & Narrow Monitors (TikTok/Reels recording, vertical monitors, tablets, phones) */
+@media (orientation: portrait), (max-width: 1180px) {
+  .media {
+    top: calc(var(--hh) + 8px);
+    bottom: clamp(190px, 28svh, 310px);
+    left: 0;
+    right: 0;
+    background: #050505 url("assets/keyframes/hero-poster-clean.jpg") 50% 50% / contain no-repeat;
+  }
+  .media video {
+    object-fit: contain;
+    object-position: 50% 50%;
+  }
+  .media::after {
+    background:
+      linear-gradient(180deg, #050505 0%, transparent 14%, transparent 82%, #050505 100%),
+      linear-gradient(90deg, #050505 0%, transparent 8%, transparent 92%, #050505 100%);
+  }
+  .scene, .scene.l, .scene.r {
+    top: auto;
+    left: var(--pad);
+    right: var(--pad);
+    width: auto;
+    max-width: 680px;
+    margin-inline: auto;
+    text-align: center;
+    bottom: clamp(64px, 7.5svh, 112px);
+    padding: 0 8px;
+  }
+  .scene-title {
+    font-size: clamp(1.9rem, 1.15rem + 2.4vw, 3.2rem);
+    margin-bottom: 0.45rem;
+  }
+  .scene-copy {
+    max-width: 520px;
+    margin: 0 auto;
+    font-size: clamp(0.84rem, 0.78rem + 0.28vw, 1rem);
+    line-height: 1.55;
+  }
+  .scroll-cue {
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  .scroll-cue::after {
+    height: 22px;
+    margin-top: 0.35rem;
+  }
+  .is-scrub .chapter-dots {
+    display: flex;
+    right: 16px;
+    top: 40%;
+  }
+}
+
+/* Header & section stacking breakpoints */
 @media (max-width: 1160px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .promise-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -589,12 +643,19 @@ dialog p { margin-bottom: 1.4rem; color: var(--ivory-soft); }
   .burger { display: block; }
   .finder-grid, .signature, .pm-grid { grid-template-columns: 1fr; }
   .layers { grid-template-columns: 1fr; max-width: 480px; }
-  .scene, .scene.l, .scene.r {
-    top: auto; left: var(--pad); right: var(--pad);
-    width: auto; max-width: 520px; margin-inline: auto;
-    text-align: center; bottom: calc(max(2.6rem, 7svh) + env(safe-area-inset-bottom));
-  }
+}
+@media (max-width: 720px) {
   .chapter-dots { display: none !important; }
+  .media {
+    top: calc(var(--hh) + 18px);
+    bottom: 34svh;
+  }
+  .scene, .scene.l, .scene.r {
+    bottom: calc(max(2.6rem, 6svh) + env(safe-area-inset-bottom));
+  }
+  .scene-title {
+    font-size: clamp(1.75rem, 7vw, 2.3rem);
+  }
 }
 @media (max-width: 640px) {
   .cards { grid-template-columns: 1fr; max-width: 400px; }

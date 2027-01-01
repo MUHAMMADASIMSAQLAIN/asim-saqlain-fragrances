@@ -272,7 +272,7 @@
   // ---------- Scroll-Controlled Hero Video ----------
   const hero = $('#hero'), sticky = $('#sticky'), video = $('#ritual');
   const header = $('#header'), exitEl = $('#exit'), cue = $('#cue'), progressEl = $('#hero-progress');
-  const mqScrub = matchMedia('(min-width:1025px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+  const mqScrub = matchMedia('(min-width:720px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
   const scenes = [...document.querySelectorAll('.scene')].map(el => ({ el, s: +el.dataset.start, e: +el.dataset.end }));
   const dots = [...document.querySelectorAll('#chapter-dots button')];
 
