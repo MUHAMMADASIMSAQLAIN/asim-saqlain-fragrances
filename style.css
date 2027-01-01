@@ -580,63 +580,6 @@ dialog p { margin-bottom: 1.4rem; color: var(--ivory-soft); }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* Responsive */
-/* Portrait & Narrow Monitors (TikTok/Reels recording, vertical monitors, tablets, phones) */
-@media (orientation: portrait), (max-width: 1180px) {
-  .hero, .sticky { background: #000 !important; }
-  .media {
-    top: calc(var(--hh) + 2svh);
-    bottom: clamp(230px, 31svh, 400px);
-    left: 0;
-    right: 0;
-    background: #000 url("assets/keyframes/hero-poster-clean.jpg") 50% 50% / contain no-repeat;
-  }
-  .media video {
-    object-fit: contain;
-    object-position: 50% 50%;
-    transform: scale(1.24);
-    transform-origin: 50% 50%;
-  }
-  .media::after {
-    background:
-      linear-gradient(180deg, #000 0%, transparent 18%, transparent 80%, #000 100%),
-      linear-gradient(90deg, #000 0%, transparent 12%, transparent 88%, #000 100%);
-  }
-  .scene, .scene.l, .scene.r {
-    top: auto;
-    left: var(--pad);
-    right: var(--pad);
-    width: auto;
-    max-width: 720px;
-    margin-inline: auto;
-    text-align: center;
-    bottom: clamp(100px, 14svh, 250px);
-    padding: 0 10px;
-  }
-  .scene-title {
-    font-size: clamp(2.1rem, 1.3rem + 2.8vw, 3.8rem);
-    margin-bottom: 0.55rem;
-  }
-  .scene-copy {
-    max-width: 560px;
-    margin: 0 auto;
-    font-size: clamp(0.88rem, 0.8rem + 0.35vw, 1.12rem);
-    line-height: 1.55;
-  }
-  .scroll-cue {
-    bottom: max(1.6rem, env(safe-area-inset-bottom));
-  }
-  .scroll-cue::after {
-    height: 28px;
-    margin-top: 0.45rem;
-  }
-  .is-scrub .chapter-dots {
-    display: flex;
-    right: 20px;
-    top: 40%;
-  }
-}
-
-/* Header & section stacking breakpoints */
 @media (max-width: 1160px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .promise-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -646,22 +589,12 @@ dialog p { margin-bottom: 1.4rem; color: var(--ivory-soft); }
   .burger { display: block; }
   .finder-grid, .signature, .pm-grid { grid-template-columns: 1fr; }
   .layers { grid-template-columns: 1fr; max-width: 480px; }
-}
-@media (max-width: 720px) {
-  .chapter-dots { display: none !important; }
-  .media {
-    top: calc(var(--hh) + 12px);
-    bottom: 34svh;
-  }
-  .media video {
-    transform: none;
-  }
   .scene, .scene.l, .scene.r {
-    bottom: calc(max(2.6rem, 6svh) + env(safe-area-inset-bottom));
+    top: auto; left: var(--pad); right: var(--pad);
+    width: auto; max-width: 520px; margin-inline: auto;
+    text-align: center; bottom: calc(max(2.6rem, 7svh) + env(safe-area-inset-bottom));
   }
-  .scene-title {
-    font-size: clamp(1.75rem, 7vw, 2.3rem);
-  }
+  .chapter-dots { display: none !important; }
 }
 @media (max-width: 640px) {
   .cards { grid-template-columns: 1fr; max-width: 400px; }
